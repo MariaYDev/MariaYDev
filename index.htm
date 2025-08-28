@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maria Youssef portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .blob {
+      background: linear-gradient(135deg, #ff6f61, #6b38fb, #2acfcf);
+      filter: blur(40px);
+      border-radius: 50%;
+      opacity: 0.6;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-30px);
+      }
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    
+    .fade-slide {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    
+    .fade-slide.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-10 py-6">
+    <div class="text-white text-lg font-bold">Maria Youssef</div>
+    <div class="space-x-6 hidden md:flex text-white text-sm">
+      <a href="#about">About Me</a>
+      <a href="#myWork">Projects</a>
+    </div>
+    <button id="contactBtn" class="bg-white text-black px-4 py-1 rounded-full text-sm">Contact Me</button>
+   
+  </nav>
+ 
+  <div id="contactInfo" class="glass hidden text-white p-4 rounded-lg shadow-lg w-64 absolute right-2 top-20 z-50 text-sm transition-all duration-300">
+    <p>Email: <br><a href="mailto:mariayoussef61@gmail.com" target="_blank" class="text-blue-500 underline" rel="noopener noreferrer">mariayoussef61@gmail.com</a></p>
+
+    <p>GitHub: <a href="https://github.com/MariaYDev" target="_blank" class="text-blue-500 underline">https://github.com/MariaYDev</a></p>
+</div>
+
+  <!-- Hero Section -->
+  <section class="relative text-center px-6 pt-20 pb-20 fade-slide">
+    <div class="absolute w-[400px] h-[400px] blob top-0 left-1/2 transform -translate-x-1/2 -z-10"></div>
+
+    <h1 class="text-6xl md:text-7xl font-bold leading-tight tracking-tighter">
+      Full <span class="text-white">Stack</span><br><span class="text-white">Developper</span>
+    </h1>
+    <p class="mt-6 text-gray-300 max-w-xl mx-auto">
+        I’m a third-year computer science student, actively building experience in modern website development
+         and passionate about creating responsive, user-friendly web applications.
+    </p>
+    
+    <div class="mt-20 flex justify-center gap-4 ">
+        <a href="#myWork"><button class="border border-white px-6 py-2 rounded-full text-sm transition-colors duration-300 hover:bg-white hover:text-black active:bg-white active:text-black focus:bg-white focus:text-black">
+           View my Work
+          </button>
+        </a>
+          
+        
+          
+    </div>
+
+  </section>
+
+  <section class="glass text-center py-16 px-3 mx-20 rounded-3xl bg-white/5 mt-12 mb-60 fade-slide">
+    <div class="absolute w-[350px] h-[350px] blob top-40 left-1 transform -translate-x-1/4 -z-10"></div>
+    <div class="py-12 text-center my-12">
+        <h2 class="text-3xl font-bold mb-12">Technologies I Work With</h2>
+        <div class="flex flex-wrap justify-center gap-8 text-white text-lg">
+            <div class="glass p-4 rounded-lg mx-3 my-2 transition-all duration-300 hover:shadow-[0_4px_30px_rgba(255,255,255,0.3)]">
+              React.js
+            </div>
+            <div class="glass p-4 rounded-lg mx-3 my-2 transition-all duration-300 hover:shadow-[0_4px_30px_rgba(255,255,255,0.3)]">
+              Node.js
+            </div>
+            <div class="glass p-4 rounded-lg mx-3 my-2 transition-all duration-300 hover:shadow-[0_4px_30px_rgba(255,255,255,0.3)]">
+              Bootstrap
+            </div>
+            <div class="glass p-4 rounded-lg mx-3 my-2 transition-all duration-300 hover:shadow-[0_4px_30px_rgba(255,255,255,0.3)]">
+              TailwindCSS
+            </div>
+            <div class="glass p-4 rounded-lg mx-3 my-2 transition-all duration-300 hover:shadow-[0_4px_30px_rgba(255,255,255,0.3)]">
+              XAMPP/WAMP
+            </div>
+            <div class="glass p-4 rounded-lg mx-3 my-2 transition-all duration-300 hover:shadow-[0_4px_30px_rgba(255,255,255,0.3)]">
+              Next.js
+            </div>
+        </div>
+    </div>
+  </section>
+
+
+    <!-- About Section -->
+  <section class="flex flex-col justify-center items-center text-center py-16 px-6 mt-40 mb-60 relative min-h-[60vh] fade-slide" id="about">
+    <div class="absolute w-[200px] h-[200px] blob top-30 right-1/2 transform -translate-x-1/2 -z-10"></div>
+    <h2 class="text-3xl font-semibold mb-8">About me</h2>
+    <p class="mt-12 text-gray-300 max-w-xl mx-auto">
+            I’m a motivated and detail-oriented third-year Computer Science student
+            with a solid foundation in programming, networking, and cybersecurity. 
+            I have hands-on experience in web development, including building a full
+            -stack website, which has strengthened my practical skills and problem-solving
+            abilities. Known for being a quick learner and having a strong work ethic,
+            I’m eager to apply and further develop my technical expertise through an 
+            internship opportunity in a dynamic, real-world environment.
+    </p>
+  </section>
+ 
+  
+  <section class="text-center py-16 px-6 mt-0 fade-slide" id="myWork">
+    <div class="absolute w-[500px] h-[500px] blob bottom-30 right-1/2 transform -translate-x-1/2 -z-10"></div>
+
+    <h2 class="text-3xl font-semibold mb-12">My Work</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div class="glass p-6 rounded-xl text-left min-h-[300px] hover:scale-105 hover:shadow-[0_8px_30px_rgba(255,255,255,0.2)] transition-all duration-300 cursor-pointer">
+        <h3 class="font-bold text-lg mb-2">Solar Tech</h3>
+        <p class="text-sm text-gray-300">
+                An e-commerce platform designed for users to browse and purchase solar energy products, including solar panels,
+                inverters, and batteries. The website features a secure user authentication system with login functionality,
+                allowing customers to create accounts, manage orders, and explore various product categories focused on renewable
+                energy solutions.
+        </p>
+      </div>
+      <div class="glass p-6 rounded-xl text-left min-h-[300px] hover:scale-105 hover:shadow-[0_8px_30px_rgba(255,255,255,0.2)] transition-all duration-300 cursor-pointer">
+        <h3 class="font-bold text-lg mb-2">School Website</h3>
+        <p class="text-sm text-gray-300">
+                A modern informational website developed for educational institutions to showcase their academic programs and course offerings.
+                The site includes structured course listings, program details, and essential information for prospective and current students,
+                providing a clear and user-friendly interface to enhance engagement and accessibility.
+        </p>
+      </div>
+      <div class="glass p-6 rounded-xl text-left min-h-[300px] hover:scale-105 hover:shadow-[0_8px_30px_rgba(255,255,255,0.2)] transition-all duration-300 cursor-pointer">
+        <h3 class="font-bold text-lg mb-2">Restaurant Website</h3>
+        <p class="text-sm text-gray-300"> 
+                A dynamic website for a restaurant, featuring detailed information about the restaurant’s services, menu options,
+                and special offers. The site includes sections for online reservations, food ordering, and promotional deals, 
+                providing a seamless experience for customers to explore the restaurant’s offerings and place orders online.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-gray-500 text-sm py-6">
+    &copy; <span id="year"></span> Maria Youssef portfolio.
+  </footer>
+
+</body>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const contactBtn = document.getElementById('contactBtn');
+        const contactInfo = document.getElementById('contactInfo');
+
+        contactBtn.addEventListener('click', () => {
+             contactInfo.classList.toggle('hidden');
+        });
+
+        function revealOnScroll() {
+          const elements = document.querySelectorAll('.fade-slide');
+          const windowHeight = window.innerHeight;
+          
+
+          elements.forEach(el => {
+            const elementTop = el.getBoundingClientRect().top;
+            if (elementTop < windowHeight - 100) { // 100px before bottom viewport
+              el.classList.add('visible');
+            }
+          });
+        }
+
+      // Run on scroll and on page load
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+    </script>
+
+</html>
